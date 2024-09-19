@@ -15,6 +15,8 @@ We intended to make our game a rougelike game. Hero Quest was another inspiratio
 
 * Desktop Dungeon
 
+* Crypt of the Necrodancer
+
 ## Player Experience:
 
 The player will navigate through tile-based levels in a turn-based manner, where they are free to search for the exit without danger, until the GM becomes angry and begins spawning enemies. 
