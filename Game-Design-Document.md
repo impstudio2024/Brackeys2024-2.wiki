@@ -101,9 +101,11 @@ Players can engage in combat with enemies in three different manners by picking 
 	
 	* Unarmed (Single cell of reach)
 
-	* Sword (Three cells of reach in front of the player)
+	* Sword (3 cells of wide reach)
 
-	* Bow (5 cells of reach in front of the player)
+	* Bow (7 cells of long reach in front of the player)
+
+	* Spear (3 cells of long reach, but deals 2 hearts of damage instead of 1)
 
 A player attacks an enemy by making a movement while the enemy is in their reach, which is currently highlighted by a red square. Each attack does a predetermined amount of damage to the enemy's health on collision. The enemies attack the player in the same manner. Enemy health is displayed above their sprite.
 
