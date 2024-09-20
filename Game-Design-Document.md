@@ -124,9 +124,9 @@ Escape tiles are the final primary mechanic, and are placed for players to use t
 
 As of our 1.0 release, we have three main enemy types:
 
-	* Goblin (2HP)
+	* Goblin (1HP)
 
-	* Skeleton (1HP)
+	* Skeleton (2HP)
 
 	* Dark Knight (4HP)
 
